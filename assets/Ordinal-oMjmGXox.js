@@ -1,0 +1,4 @@
+import{$i as e,A as t,B as n,C as r,Ki as i,Ri as a,Vi as o,Wi as s,in as c,ji as l,ua as u}from"./index-vfNYAgaq.js";import{t as d}from"./Upgrades-DtI33-el.js";var f={class:`main`},p={style:{transform:`translateY(60px)`}},m={align:`center`},h=[`innerHTML`],g=i({__name:`Ordinal`,setup(i){let g=l().t;function _(){return g(`ord.1`,{amount:`<span
+					style="color: rgb(255, 63, 63)"
+					
+	>${n(r.Ordinal.base())}</span>`})}let v=c(function(){return t.upgrades[61]?[[`u51`,`u52`,`u53`,`u54`],[`u58`,`u59`,`u511`,`u512`],[`u513`,`u514`,`u515`,`u516`],[`u517`]]:[[`u51`,`u52`,`u53`,`u54`],[`u55`,`u56`,`u57`,`u58`],[`u59`,`u510`,`u511`,`u512`],[`u513`,`u514`,`u515`,`u516`],[`u517`]]});return(t,n)=>(e(),o(`div`,f,[a(`div`,p,[a(`div`,m,[a(`span`,{innerHTML:_()},null,8,h),n[0]||=a(`br`,null,null,-1),s(u(d),{upgids:u(v)},null,8,[`upgids`])])])]))}});export{g as default};

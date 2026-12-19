@@ -1,0 +1,3 @@
+import{$i as e,A as t,Bi as n,C as r,Ki as i,L as a,Ri as o,Vi as s,Wi as c,ji as l,ua as u}from"./index-vfNYAgaq.js";import{t as d}from"./Upgrades-DtI33-el.js";var f={class:`main`},p={style:{transform:`translateY(60px)`}},m=[`innerHTML`],h=i({__name:`Multip`,setup(i){let h=l().t;function g(){return h(`mul.effect`,{effect:`<span style="color: #cc33ff; font-weight: bold"
+					>${a(r.MULTIPLICATION.powerEff())}</span
+				>`})}return(r,i)=>(e(),s(`div`,f,[o(`div`,p,[u(t).firstResetBit&2?(e(),s(`div`,{key:0,align:`center`,innerHTML:g()},null,8,m)):n(``,!0),c(u(d),{upgids:[[`u31`,`u32`,`u33`,`u34`],[`u35`,`u36`,`u37`,`u38`],[`u39`,`b31`,`b32`,`b33`],[`u310`,`uH31`]]})])]))}});export{h as default};

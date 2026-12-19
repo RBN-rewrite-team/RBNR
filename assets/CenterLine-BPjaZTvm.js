@@ -1,0 +1,1 @@
+import{$i as e,Kr as t,Vi as n}from"./index-vfNYAgaq.js";var r={},i={class:`center_line margin_center`};function a(t,r){return e(),n(`div`,i)}var o=t(r,[[`render`,a]]);export{o as t};

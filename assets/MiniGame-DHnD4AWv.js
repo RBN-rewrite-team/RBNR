@@ -1,0 +1,1 @@
+import{$i as e,Ki as t,Vi as n}from"./index-vfNYAgaq.js";import"./DungeonTable-CoGKX4u3.js";import"./SkillTree-Cfa-V-09.js";var r={class:`main`},i=t({__name:`MiniGame`,setup(t){return(t,i)=>(e(),n(`div`,r))}});export{i as default};

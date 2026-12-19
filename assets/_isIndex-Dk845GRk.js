@@ -1,0 +1,1 @@
+import{di as e,ui as t}from"./index-vfNYAgaq.js";var n=`[object Symbol]`;function r(r){return typeof r==`symbol`||t(r)&&e(r)==n}var i=9007199254740991,a=/^(?:0|[1-9]\d*)$/;function o(e,t){var n=typeof e;return t??=i,!!t&&(n==`number`||n!=`symbol`&&a.test(e))&&e>-1&&e%1==0&&e<t}export{r as n,o as t};
